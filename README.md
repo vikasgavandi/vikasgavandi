@@ -1,4 +1,5 @@
 <p align="center"><img src="./terminal.svg" width="100%" alt="Vikas Shakuntal B. Gavandi, Software Engineer: Golang, NodeJS, C++"/></p>
+<p align="center"><img src="./terminal.svg" width="100%" alt="Vikas Shakuntal B. Gavandi, Software Engineer: Golang, NodeJS, C++"/></p>
 
 ### `> /experience`
 
@@ -13,15 +14,27 @@
 
 ### `> /tools`
 
-<p><img src="https://skillicons.dev/icons?i=go,nodejs,angular,cpp,js,html,css,aws,docker,git,redis,postgres,mysql,mongodb,nginx,graphql,jenkins,linux,figma,ae,ps,ai,firebase,gcp,tensorflow,react&theme=dark&perline=13" alt="Languages and tools"/></p>
+```text
+⏺ languages   Go · Node.js · C++ · JavaScript · HTML · CSS
+⏺ frameworks  Angular · React · TensorFlow · GraphQL
+⏺ data        MySQL · PostgreSQL · MongoDB · Redis · Firebase
+⏺ devops      AWS · GCP · Docker · Jenkins · Nginx · Linux · Git
+⏺ design      Figma · After Effects · Photoshop · Illustrator
+```
 
 ### `> /stats`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vikasgavandi&show_icons=true&bg_color=1f1e1d&title_color=d97757&text_color=e8e6e3&icon_color=d97757&ring_color=d97757&hide_border=true" width="49%" alt="GitHub stats"/>
-  <img src="https://streak-stats.demolab.com/?user=vikasgavandi&background=1f1e1d&ring=d97757&fire=d97757&currStreakLabel=d97757&sideNums=e8e6e3&currStreakNum=e8e6e3&sideLabels=e8e6e3&dates=8a8782&hide_border=true" width="49%" alt="GitHub streak"/>
-</p>
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikasgavandi&layout=compact&bg_color=1f1e1d&title_color=d97757&text_color=e8e6e3&icon_color=d97757&ring_color=d97757&hide_border=true" width="49%" alt="Top languages"/></p>
+```text
+⏺ 391 contributions since 2017 · 60 commits last year · longest streak 5 days
+  ⎿  as of Dec 2026
+
+  TypeScript  ██████████░░░░░░░░░░   47.6%
+  JavaScript  ███████░░░░░░░░░░░░░   33.5%
+  HTML        ██░░░░░░░░░░░░░░░░░░   11.0%
+  Go          █░░░░░░░░░░░░░░░░░░░    4.1%
+  CSS         █░░░░░░░░░░░░░░░░░░░    2.8%
+  PHP         ░░░░░░░░░░░░░░░░░░░░    1.0%
+```
 
 ### `> /blog`
 
