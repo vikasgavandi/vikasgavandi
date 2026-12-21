@@ -1,4 +1,4 @@
-<p align="center"><img src="./terminal.svg" width="100%" alt="Vikas Shakuntal B. Gavandi, Software Engineer: Golang, NodeJS, C++"/></p>
+
 <p align="center"><img src="./terminal.svg" width="100%" alt="Vikas Shakuntal B. Gavandi, Software Engineer: Golang, NodeJS, C++"/></p>
 
 ### `> /experience`
