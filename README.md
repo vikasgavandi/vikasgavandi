@@ -1,4 +1,3 @@
-
 <p align="center"><img src="./terminal.svg" width="100%" alt="Vikas Shakuntal B. Gavandi, Software Engineer: Golang, NodeJS, C++"/></p>
 
 ### `> /experience`
@@ -43,9 +42,18 @@
 
 ### `> /connect`
 
-<p><a href="https://dev.to/devikas"><img src="https://skillicons.dev/icons?i=devto" width="36" alt="devto"/></a> <a href="https://twitter.com/gavandi_vikas"><img src="https://skillicons.dev/icons?i=twitter" width="36" alt="twitter"/></a> <a href="https://www.linkedin.com/in/vikas-shakuntala-b-gavandi-689163289/"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="linkedin"/></a> <a href="https://stackoverflow.com/users/25555266/vikasgavandi-dev"><img src="https://skillicons.dev/icons?i=stackoverflow" width="36" alt="stackoverflow"/></a> <a href="https://www.instagram.com/veikasgavandi/"><img src="https://skillicons.dev/icons?i=instagram" width="36" alt="instagram"/></a></p>
-
-[Behance](https://www.behance.net/imvikasgavandi) · [Medium](https://medium.com/@vikasgavandi.dev) · [YouTube](https://www.youtube.com/@ekalavyastudio3706) · [Portfolio](https://vikasgavandi.github.io/portfolio/) · [vikasgavandi.dev@gmail.com](mailto:vikasgavandi.dev@gmail.com)
+<p>
+  <a href="https://dev.to/devikas"><img src="https://img.shields.io/badge/dev.to-1f1e1d?style=for-the-badge&logo=devdotto&logoColor=d97757" alt="dev.to"/></a>
+  <a href="https://twitter.com/gavandi_vikas"><img src="https://img.shields.io/badge/X-1f1e1d?style=for-the-badge&logo=x&logoColor=d97757" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/vikas-shakuntala-b-gavandi-689163289/"><img src="https://img.shields.io/badge/LinkedIn-1f1e1d?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://stackoverflow.com/users/25555266/vikasgavandi-dev"><img src="https://img.shields.io/badge/Stack_Overflow-1f1e1d?style=for-the-badge&logo=stackoverflow&logoColor=d97757" alt="Stack Overflow"/></a>
+  <a href="https://www.instagram.com/veikasgavandi/"><img src="https://img.shields.io/badge/Instagram-1f1e1d?style=for-the-badge&logo=instagram&logoColor=d97757" alt="Instagram"/></a>
+  <a href="https://www.behance.net/imvikasgavandi"><img src="https://img.shields.io/badge/Behance-1f1e1d?style=for-the-badge&logo=behance&logoColor=d97757" alt="Behance"/></a>
+  <a href="https://medium.com/@vikasgavandi.dev"><img src="https://img.shields.io/badge/Medium-1f1e1d?style=for-the-badge&logo=medium&logoColor=d97757" alt="Medium"/></a>
+  <a href="https://www.youtube.com/@ekalavyastudio3706"><img src="https://img.shields.io/badge/YouTube-1f1e1d?style=for-the-badge&logo=youtube&logoColor=d97757" alt="YouTube"/></a>
+  <a href="https://vikasgavandi.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1f1e1d?style=for-the-badge&logo=githubpages&logoColor=d97757" alt="Portfolio"/></a>
+  <a href="mailto:vikasgavandi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1f1e1d?style=for-the-badge&logo=gmail&logoColor=d97757" alt="Email"/></a>
+</p>
 
 ```text
 ✦ "Code is poetry in logic — elegant, minimal, and powerful."
